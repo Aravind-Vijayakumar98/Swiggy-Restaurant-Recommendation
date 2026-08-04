@@ -1,0 +1,21 @@
+id,name,city,rating,rating_count,cost,cuisine,lic_no,link,address,menu
+1,Truffles,Bangalore,4.5,10000,800,American;Fast Food,LIC123,http,Koramangala,Burger;Fries
+2,Meghana Foods,Bangalore,4.3,15000,600,Biryani;Andhra,LIC124,http,Indiranagar,Mutton Biryani
+3,Bawarchi,Hyderabad,4.1,20000,500,Biryani;North Indian,LIC125,http,RTC X Roads,Chicken Biryani
+4,Leon Grill,Bangalore,4.0,5000,400,Fast Food;Arabian,LIC126,http,HSR Layout,Shawarma
+5,Karim's,Delhi,4.4,12000,900,Mughlai;North Indian,LIC127,http,Chandni Chowk,Mutton Korma
+6,Paradise,Hyderabad,4.2,25000,600,Biryani,LIC128,http,Secunderabad,Biryani
+7,Indian Accent,Delhi,4.8,3000,4000,Modern Indian,LIC129,http,Lodhi Road,Tasting Menu
+8,Peter Cat,Kolkata,4.6,8000,1000,Continental;North Indian,LIC130,http,Park Street,Chelo Kebab
+9,Toit,Bangalore,4.7,11000,1500,Italian;American,LIC131,http,Indiranagar,Pizza
+10,Peshawri,Chennai,4.5,4000,3000,North Indian,LIC132,http,ITC Grand Chola,Dal Bukhara
+11,Burger King,Bangalore,3.8,12000,300,American;Fast Food,LIC133,http,MG Road,Whopper;Fries
+12,Empire Restaurant,Bangalore,4.2,18000,500,North Indian;Mughlai,LIC134,http,Church Street,Kebabs;Biryani
+13,Absolute Barbecue,Hyderabad,4.6,15000,1200,North Indian;Continental,LIC135,http,Banjara Hills,Buffet;Grill
+14,Oasis,Delhi,4.3,6000,800,North Indian;Chinese,LIC136,http,Connaught Place,Noodles;Curry
+15,Buhari,Chennai,4.1,10000,600,South Indian;Biryani,LIC137,http,Mount Road,Chicken 65
+16,Arsalan,Kolkata,4.5,22000,700,Mughlai;Biryani,LIC138,http,Park Circus,Mutton Biryani
+17,Dindigul Thalappakatti,Chennai,4.2,9000,800,Biryani;South Indian,LIC139,http,T Nagar,Seeraga Samba Biryani
+18,Cafe Bahar,Hyderabad,4.3,13000,500,Biryani;Hyderabadi,LIC140,http,Hyderguda,Haleem;Biryani
+19,Big Brewsky,Bangalore,4.6,11000,2000,Continental;North Indian,LIC141,http,Sarjapur Road,Craft Beer;Pizza
+20,Gulati,Delhi,4.5,8000,1500,North Indian;Mughlai,LIC142,http,Pandara Road,Butter Chicken
